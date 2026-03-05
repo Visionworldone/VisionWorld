@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Vision World</title>
+  <meta content="" name="description">
+  <meta content="" name="keywords">
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">  
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Font Awesome for social icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+
+  <!-- =======================================================
+  * Template Name: iPortfolio
+  * Template URL: https://bootstrapmade.com/iportfolio-bootstrap-portfolio-websites-template/
+  * Updated: Jun 29 2024 with Bootstrap v5.3.3
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+</head>
+
+<body class="index-page">
+
+  
+
+  <main class="main">
+    <div class="main">
+    
+
+      
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2 class="contact-animated-h2">Contact</h2>
+        
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-5">
+
+            <div class="info-wrap">
+             
+
+             
+
+              <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="400">
+                <i class="bi bi-envelope flex-shrink-0"></i>
+                <div>
+                  <h3>Email</h3>
+                  <p>VisionWorld@gmail.com</p>
+                </div>
+              </div><!-- End Info Item -->
+
+             
+            </div>
+          </div>
+          
+
+          <div class="col-lg-7">
+  <form id="contact-form" action="https://formspree.io/f/mqaqgenq" method="post" data-aos="fade-up" data-aos-delay="200">
+    <div class="row gy-4">
+
+      <div class="col-md-6">
+        <label for="name-field" class="pb-2">Your Name</label>
+        <input type="text" name="name" id="name-field" class="form-control" required>
+      </div>
+
+      <div class="col-md-6">
+        <label for="email-field" class="pb-2">Your Email</label>
+        <input type="email" class="form-control" name="email" id="email-field" required>
+      </div>
+
+      <div class="col-md-12">
+        <label for="subject-field" class="pb-2">Subject</label>
+        <input type="text" class="form-control" name="subject" id="subject-field" required>
+      </div>
+
+      <div class="col-md-12">
+        <label for="message-field" class="pb-2">Message</label>
+        <textarea class="form-control" name="message" rows="10" id="message-field" required></textarea>
+      </div>
+
+      <div class="col-md-12 text-center">
+        <div id="success-message" class="text-success pb-3" style="display: none;">
+          ✅ Your message has been sent. Thank you!
+        </div>
+        <div id="error-message" class="text-danger pb-3" style="display: none;">
+          ❌ Something went wrong. Please try again later.
+        </div>
+
+        <button type="submit"><i class="fas fa-paper-plane"></i> Send Message</button>
+      </div>
+
+    </div>
+  </form>
+</div>
+<script>
+  const form = document.getElementById('contact-form');
+  const successMessage = document.getElementById('success-message');
+  const errorMessage = document.getElementById('error-message');
+
+  form.addEventListener('submit', async function (e) {
+    e.preventDefault();
+
+    // Hide messages first
+    successMessage.style.display = 'none';
+    errorMessage.style.display = 'none';
+
+    const formData = new FormData(form);
+
+    try {
+      const response = await fetch(form.action, {
+        method: 'POST',
+        body: formData,
+        headers: {
+          'Accept': 'application/json'
+        }
+      });
+
+      if (response.ok) {
+        successMessage.style.display = 'block';
+        form.reset(); // ✅ Clear the form
+      } else {
+        errorMessage.style.display = 'block';
+      }
+    } catch (error) {
+      errorMessage.style.display = 'block';
+    }
+  });
+</script>
+
+  <script>
+    // Show thin white line on navbar when scrolling
+    window.addEventListener('scroll', function() {
+      const navbar = document.querySelector('.centered-navbar');
+      if (window.scrollY > 0) {
+        navbar.classList.add('scrolled');
+      } else {
+        navbar.classList.remove('scrolled');
+      }
+    });
+  </script>
+
+  </main>
+
+  <!-- New Bottom Section -->
+<section id="bottom-section" class="bottom-section">
+  <div class="container">
+    <!-- Content can be added here later -->
+  </div>
+</section>
+
+
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/typed.js/typed.umd.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+  <script>
+  // Animate hero section p color
+  const heroP = document.querySelector('.hero-animated-p');
+  const colors = ['#f1630e', '#f4920b', '#fdcb02', '#fbde04', ' #feef01']; // orange, red, blue, green, pink
+  let colorIndex = 0;
+  if (heroP) {
+    setInterval(() => {
+      colorIndex = (colorIndex + 1) % colors.length;
+      heroP.style.color = colors[colorIndex];
+    }, 700);
+    // Set initial color
+    heroP.style.color = colors[0];
+  }
+</script>
+
+<script>
+  // Animate About section h2 color
+  const aboutH2 = document.querySelector('.about-animated-h2');
+  const aboutColors = ['#f1630e', '#f4920b', '#fdcb02', '#fbde04', '#feef01'];
+  let aboutColorIndex = 0;
+  if (aboutH2) {
+    setInterval(() => {
+      aboutColorIndex = (aboutColorIndex + 1) % aboutColors.length;
+      aboutH2.style.color = aboutColors[aboutColorIndex];
+    }, 900);
+    // Set initial color
+    aboutH2.style.color = aboutColors[0];
+  }
+</script>
+
+<script>
+  // Animate Skills section h2 color
+  const skillsH2 = document.querySelector('.skills-animated-h2');
+  const skillsColors = ['#f1630e', '#f4920b', '#fdcb02', '#fbde04', '#feef01'];
+  let skillsColorIndex = 0; 
+  if (skillsH2) {
+    setInterval(() => {
+      skillsColorIndex = (skillsColorIndex + 1) % skillsColors.length;
+      skillsH2.style.color = skillsColors[skillsColorIndex];
+    }, 900);
+    // Set initial color
+    skillsH2.style.color = skillsColors[0];
+  }
+</script>
+
+<script>
+  // Animate Resume section h2 color
+  const resumeH2 = document.querySelector('.resume-animated-h2');
+  const resumeColors = ['#f1630e', '#f4920b', '#fdcb02', '#fbde04', '#feef01'];
+  let resumeColorIndex = 0;
+  if (resumeH2) {
+    setInterval(() => {
+      resumeColorIndex = (resumeColorIndex + 1) % resumeColors.length;
+      resumeH2.style.color = resumeColors[resumeColorIndex];
+    }, 900);
+    // Set initial color
+    resumeH2.style.color = resumeColors[0];
+  }
+</script>
+
+<script>
+  // Animate Portfolio section h2 color
+  document.addEventListener('DOMContentLoaded', function() {
+    const portfolioH2 = document.querySelector('.portfolio-animated-h2');
+    console.log('Portfolio H2 found:', portfolioH2); // Debug log
+    const portfolioColors = ['#f1630e', '#f4920b', '#fdcb02', '#fbde04', '#feef01'];
+    let portfolioColorIndex = 0;
+    if (portfolioH2) {
+      setInterval(() => {
+        portfolioColorIndex = (portfolioColorIndex + 1) % portfolioColors.length;
+        portfolioH2.style.setProperty('color', portfolioColors[portfolioColorIndex], 'important');
+        console.log('Portfolio color changed to:', portfolioColors[portfolioColorIndex]); // Debug log
+      }, 900);
+      // Set initial color
+      portfolioH2.style.setProperty('color', portfolioColors[0], 'important');
+    }
+  });
+</script>
+
+  <script>
+  // Animate Contact section h2 color
+  const contactH2 = document.querySelector('.contact-animated-h2');
+  const contactColors = ['#f1630e', '#f4920b', '#fdcb02', '#fbde04', '#feef01'];
+  let contactColorIndex = 0;
+  if (contactH2) {
+    setInterval(() => {
+      contactColorIndex = (contactColorIndex + 1) % contactColors.length;
+      contactH2.style.setProperty('color', contactColors[contactColorIndex], 'important');
+    }, 900);
+    // Set initial color
+    contactH2.style.setProperty('color', contactColors[0], 'important');
+  }
+
+  // Handle responsive name display
+  function updateHeroName() {
+    const heroName = document.getElementById('hero-name');
+    if (heroName) {
+      if (window.innerWidth <= 480) {
+        heroName.textContent = 'Vsision World';
+      } else {
+        heroName.textContent = 'Vsision World BANDARA';
+      }
+    }
+  }
+
+  // Run on page load
+  updateHeroName();
+
+  // Run on window resize
+  window.addEventListener('resize', updateHeroName);
+</script>
+
+</body>
+
+</html>
